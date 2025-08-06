@@ -1,0 +1,32 @@
+{
+  "name": "webhookguard",
+  "version": "1.0.0",
+  "description": "A secure webhook signature library for Node.js.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/killcod3/webhookguard-node.git"
+  },
+  "keywords": [
+    "webhook",
+    "security",
+    "signature",
+    "rsa",
+    "pss"
+  ],
+  "author": "Jawad Shafique",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "files": [
+    "lib/",
+    "index.js",
+    "README.md",
+    "DOCUMENTATION.md",
+    "LICENSE"
+  ]
+}
